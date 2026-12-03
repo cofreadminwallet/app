@@ -4,10 +4,10 @@
 
 runConfig:
   minInstances: 0
-  maxInstances: 5
-  concurrency: 80
+  maxInstances: 1
+  concurrency: 100
   cpu: 1
-  memoryMiB: 1024
+  memoryMiB: 512
 
 scripts:
   buildCommand: npm run build
@@ -17,5 +17,4 @@ env:
   - variable: NODE_ENV
     value: production
     availability:
-      - BUILD
       - RUNTIME
