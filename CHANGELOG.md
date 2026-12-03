@@ -7,6 +7,9 @@ All notable changes to this project will be documented in this file.
 ### Added
 - **Direct Production System Launch Badges:** Added localized high-visibility launch badges (`Launch Full System`, `Acessar Sistema Completo`, `Abrir Sistema Completo`, and `启动完整系统`) pointing to the web application across all multilingual documentation files (`README.md`, `README.pt-BR.md`, `README.es-ES.md`, and `README.zh-Hans.md`).
 
+### Changed
+- **Cloud Run & Firebase App Hosting Resource Optimization (`apphosting.yaml`):** Right-sized runtime container memory (`memoryMiB: 512`), tuned single-instance concurrency (`maxInstances: 1`, `concurrency: 100`, `minInstances: 0`), and scoped `NODE_ENV=production` strictly to `RUNTIME` to maximize free-tier quota efficiency and prevent unexpected scaling costs.
+
 ## [1.0.6] - 2026-11-14
 
 ### Added
